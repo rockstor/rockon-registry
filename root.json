@@ -56,6 +56,7 @@
   "omada controller": "omada-controller.json",
   "ombi": "ombi.json",
   "openspeedtest": "OpenSpeedTest.json",
+  "pangolin-cli": "pangolin-cli.json",
   "paperless-ngx": "paperless-ngx.json",
   "pi-hole": "pi-hole.json",
   "plex": "plex.json",
