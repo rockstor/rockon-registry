@@ -1,6 +1,6 @@
 {
   "Thingport": {
-    "description": "Self-hosted library that imports, organises, designs, and never loses your favourite 3D print models. <p>Requires its own PostgreSQL container, installed with this Rock-on. Two secrets must be set before installation: the database password and the login-signing secret.</p><p>Based on the official <a href='https://github.com/Thingport/Thingport/pkgs/container/thingport' target='_blank'>OCI image</a>, available for amd64 architecture only.</p>",
+    "description": "Self-hosted library that imports, organises, designs, and never loses your favourite 3D print models. <p>Requires its own PostgreSQL container, installed with this Rock-on. Two secrets must be set before installation: the database password and the login-signing secret.</p><p>Based on the official <a href='https://github.com/Thingport/Thingport/pkgs/container/thingport' target='_blank'>OCI image</a>, available for amd64 and arm64 architecture.</p>",
     "version": "1.0",
     "website": "https://thingport.net/",
     "containers": {
