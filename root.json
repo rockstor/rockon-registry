@@ -76,6 +76,7 @@
   "syncthing": "syncthing.json",
   "tautulli": "tautulli.json",
   "teamspeak3": "teamspeak3.json",
+  "thingport": "thingport.json",
   "transmission - openvpn": "transmission-with-openvpn.json",
   "transmission ls": "transmission-ls.json",
   "ubiquiti unifi": "unifi.json",
